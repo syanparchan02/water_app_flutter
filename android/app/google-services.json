@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696973570633",
+    "project_id": "testing-56baa",
+    "storage_bucket": "testing-56baa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696973570633:android:abf3b5e514dcd84af3c598",
+        "android_client_info": {
+          "package_name": "com.example.water_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVPCnp8W8Em0Oo2NgcP3CXIu0A1C6An04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
